@@ -1,0 +1,10 @@
+baseURL: https://joao-valente.github.io/
+locale: en-us
+title: João's Blog
+theme: PaperMod
+caches:
+  images:
+    dir: :cacheDir/images
+params:
+  disableSpecial1stPost: true
+  disableThemeToggle: true

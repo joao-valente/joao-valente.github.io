@@ -1,7 +1,0 @@
-baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'João Valente'
-theme = 'PaperMod'
-[caches]
-  [caches.images]
-    dir = ':cacheDir/images'
